@@ -18,3 +18,4 @@ jobs:
         with:
           name: mod-foufou
           path: build/libs/*.jar
+          
